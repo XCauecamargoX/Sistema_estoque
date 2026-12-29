@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<AnchorPane fx:id="painelPrincipal" prefHeight="700.0" prefWidth="858.0" style="-fx-background-color: #FADD00;" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="rocket.Controller.ExcluirProdutoController">
+
+    <children>
+        <Label layoutX="14.0" layoutY="171.0" text="Código do produto que deseja excluir">
+            <font>
+                <Font name="Segoe UI Symbol" size="18.0" />
+            </font>
+        </Label>
+        <TextField fx:id="idDoProdutoTxtF" layoutX="315.0" layoutY="172.0" prefWidth="60.0" promptText="Código" />
+      <Pane prefHeight="126.0" prefWidth="858.0" style="-fx-background-color: #CFBB23;">
+         <children>
+            <FontIcon iconLiteral="mdi2d-delete" iconSize="100" layoutX="379.0" layoutY="100.0" />
+         </children>
+      </Pane>
+      <Label layoutX="14.0" layoutY="249.0" text="Produto selecionado:">
+         <font>
+            <Font name="Segoe UI Symbol" size="18.0" />
+         </font>
+      </Label>
+      <VBox layoutX="14.0" layoutY="276.0" prefHeight="282.0" prefWidth="550.0" style="-fx-background-color: #CFBB23;">
+         <children>
+            <Label text="Código">
+               <font>
+                  <Font name="Segoe UI Symbol" size="18.0" />
+               </font>
+            </Label>
+            <Separator orientation="VERTICAL" prefHeight="35.0" visible="false" />
+            <Label text="Nome">
+               <font>
+                  <Font name="Segoe UI Symbol" size="18.0" />
+               </font>
+            </Label>
+            <Separator orientation="VERTICAL" prefHeight="35.0" visible="false" />
+            <Label text="Tipo">
+               <font>
+                  <Font name="Segoe UI Symbol" size="18.0" />
+               </font>
+            </Label>
+            <Separator orientation="VERTICAL" prefHeight="35.0" visible="false" />
+            <Label text="Quantidade em estoque">
+               <font>
+                  <Font name="Segoe UI Symbol" size="18.0" />
+               </font>
+            </Label>
+            <Separator orientation="VERTICAL" prefHeight="35.0" visible="false" />
+            <Label text="Preço">
+               <font>
+                  <Font name="Segoe UI Symbol" size="18.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+      <VBox layoutX="564.0" layoutY="276.0" prefHeight="282.0" prefWidth="279.0" style="-fx-background-color: #CFBB23;">
+         <children>
+            <Label fx:id="codigoDoProdutoLbl">
+               <font>
+                  <Font name="Segoe UI Symbol" size="18.0" />
+               </font>
+            </Label>
+            <Separator orientation="VERTICAL" prefHeight="35.0" visible="false" />
+            <Label fx:id="nomeDoProdutoLbl">
+               <font>
+                  <Font name="Segoe UI Symbol" size="18.0" />
+               </font>
+            </Label>
+            <Separator orientation="VERTICAL" prefHeight="35.0" visible="false" />
+            <Label fx:id="tipoLbl">
+               <font>
+                  <Font name="Segoe UI Symbol" size="18.0" />
+               </font>
+            </Label>
+            <Separator orientation="VERTICAL" prefHeight="35.0" visible="false" />
+            <Label fx:id="quantidadeEmEstoqueLbl">
+               <font>
+                  <Font name="Segoe UI Symbol" size="18.0" />
+               </font>
+            </Label>
+            <Separator orientation="VERTICAL" prefHeight="35.0" visible="false" />
+            <Label fx:id="precoLbl">
+               <font>
+                  <Font name="Segoe UI Symbol" size="18.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+      <AnchorPane layoutX="14.0" layoutY="558.0" prefHeight="126.0" prefWidth="829.0" style="-fx-background-color: #CFBB23;">
+         <children>
+            <Button fx:id="cancelarExclusaoBtn" layoutX="51.0" layoutY="41.0" mnemonicParsing="false" prefHeight="35.0" prefWidth="288.0" text="Cancelar" AnchorPane.leftAnchor="85.0" />
+            <Button fx:id="excluirProdutoBtn" layoutX="439.0" layoutY="41.0" mnemonicParsing="false" prefHeight="35.0" prefWidth="288.0" text="Excluir" AnchorPane.rightAnchor="85.0" />
+            <Separator layoutX="373.0" layoutY="46.0" prefHeight="25.0" prefWidth="85.0" visible="false" />
+         </children>
+      </AnchorPane>
+    </children>
+</AnchorPane>

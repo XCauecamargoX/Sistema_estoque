@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+
+<AnchorPane prefHeight="820.0" prefWidth="1280.0" style="-fx-background-color: #FADD00;" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="rocket.Controller.ConsultarProdutoController">
+   <children>
+      <AnchorPane prefHeight="101.0" prefWidth="1280.0" style="-fx-background-color: #CFBB23;">
+         <children>
+            <Label layoutX="474.0" layoutY="25.0" text="Estoque de produtos">
+               <font>
+                  <Font name="Segoe UI Symbol" size="36.0" />
+               </font>
+            </Label>
+            <FontIcon iconLiteral="mdi2p-package-variant-closed" iconSize="50" layoutX="806.0" layoutY="71.0" text="󰏗" />
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutY="101.0" prefHeight="719.0" prefWidth="312.0" style="-fx-background-color: #CFBB23;" />
+      <TableView layoutX="312.0" layoutY="101.0" prefHeight="566.0" prefWidth="969.0">
+        <columns>
+            <TableColumn prefWidth="150.0" text="Código" />
+          <TableColumn prefWidth="200.0" text="Nome " />
+          <TableColumn minWidth="0.0" prefWidth="200.0" text="Tipo" />
+            <TableColumn prefWidth="200.0" text="Quantidade" />
+            <TableColumn prefWidth="150.0" text="Valor" />
+        </columns>
+      </TableView>
+      <Button layoutX="712.0" layoutY="756.0" mnemonicParsing="false" prefHeight="10.0" prefWidth="150.0" text="Procurar ">
+         <font>
+            <Font name="Segoe UI Symbol" size="18.0" />
+         </font>
+      </Button>
+      <TextField layoutX="712.0" layoutY="723.0" />
+      <Label layoutX="503.0" layoutY="722.0" text="Digite o nome do produto ">
+         <font>
+            <Font name="Segoe UI Symbol" size="18.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
