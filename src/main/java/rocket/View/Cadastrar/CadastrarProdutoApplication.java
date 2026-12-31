@@ -10,7 +10,7 @@ public class CadastrarProdutoApplication{
 
     public void abrirTela() throws IOException {
         FXMLLoader carregarMenu = new FXMLLoader(CadastrarProdutoApplication.class.getResource("/rocket/CadastrarProduto.fxml"));
-        Scene scene = new Scene(carregarMenu.load(), 950, 700);
+        Scene scene = new Scene(carregarMenu.load(), 950, 600);
         Stage stage = new Stage();
         stage.setTitle("Cadastro de produto");
         stage.setScene(scene);

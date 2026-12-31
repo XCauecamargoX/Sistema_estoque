@@ -10,7 +10,7 @@ import java.io.IOException;
 public class AtualizarProdutoApplication{
     public void abrirTela() throws IOException {
         FXMLLoader carregarMenu = new FXMLLoader(AtualizarProdutoApplication.class.getResource("/rocket/AtualizarProduto.fxml"));
-        Scene scene = new Scene(carregarMenu.load(), 950, 700);
+        Scene scene = new Scene(carregarMenu.load(), 950, 850);
         Stage stage = new Stage();
         stage.setTitle("Atualização de produto");
         stage.setScene(scene);
